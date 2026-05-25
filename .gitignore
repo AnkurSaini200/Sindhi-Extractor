@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Temp files
+temp/
+
+# Output files
+output/
+
+# Input PDFs/images
+input/
+
+# OS files
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
